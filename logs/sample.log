@@ -1,0 +1,4 @@
+2026-04-17 10:15:32 ERROR Router1 Interface Gi0/1 down
+2026-04-17 10:15:35 INFO Router1 Interface Gi0/1 up
+2026-04-17 10:16:10 WARN Router2 High CPU usage 85%
+2026-04-17 10:17:22 ERROR Router3 Packet loss detected 192.168.1.1
